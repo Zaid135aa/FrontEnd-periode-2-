@@ -1,0 +1,81 @@
+
+/* Achtergrond van de pagina */
+body {
+    margin: 0;
+    min-height: 1600px;
+    background: linear-gradient(135deg, #080d32, #064078);
+    font-family: Arial, sans-serif;
+}
+
+/* Algemene stijl van de bubbels */
+.bubble {
+    background-color: #eee;
+    color: black;
+    width: 200px;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+.bubble p {
+    margin: 20px 0;
+}
+
+/* Container */
+.bubble-container {
+    position: relative;
+    width: 50%;
+    height: 860px;
+    margin: 20px auto;
+    border: 1px solid darkred;
+    box-sizing: content-box;
+}
+
+/* BUBBEL 1: Scrollt mee met de pagina */
+.bubble-scroll {
+    position: absolute;
+    top: 29px;
+    left: 27px;
+}
+
+/* BUBBEL 2: Counter rechtsboven */
+.bubble-counter {
+    position: absolute;
+    top: 10px;
+    left: 38%;
+}
+
+.counter {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    padding: 4px 7px;
+    font-size: 14px;
+}
+
+/* BUBBEL 3: Rechtsonder in de container */
+.bubble-bottom-right {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+}
+
+/* BUBBEL 4: Sticky bovenaan het scherm */
+.bubble-sticky {
+    position: sticky;
+    top: 0;
+    margin-left: 20%;
+    margin-top: 194px;
+}
+
+/* BUBBEL 5: Een beetje naar rechts */
+.bubble-right {
+    position: relative;
+    margin-left: 50%;
+    margin-top: 20px;
+}
