@@ -1,0 +1,143 @@
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    background-color: #000000;
+    padding: 20px 10px;
+}
+
+.navbar .nav-link {
+    color: white;
+    font-weight: bold;
+    margin-right: 20px;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #00bfff;
+}
+
+.navbar .nav-link.active {
+    color: #00bfff;
+}
+
+.navbar-toggler {
+    background-color: white;
+}
+
+.navbar-toggler-icon {
+    filter: none;
+}
+
+
+/* BANNER */
+
+.banner {
+    position: relative;
+    width: 100%;
+    height: 90vh;
+    min-height: 450px;
+    overflow: hidden;
+}
+
+.banner-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* DARK OVERLAY */
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+}
+
+
+/* BLACK TEXT BOX */
+
+.banner-content {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    z-index: 2;
+
+    background-color: black;
+    color: white;
+
+    width: 355px;
+    padding: 30px 18px;
+}
+
+.banner-content h1 {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.banner-content p {
+    color: white;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+
+/* BUTTON */
+
+.banner-btn {
+    display: inline-block;
+    background-color: #00aeef;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.banner-btn:hover {
+    background-color: #0088bb;
+    color: white;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .banner {
+        height: 75vh;
+    }
+
+    .banner-content {
+        left: 5%;
+        width: 90%;
+        padding: 25px;
+    }
+
+    .banner-content h1 {
+        font-size: 22px;
+    }
+
+    .navbar .nav-link {
+        margin-right: 0;
+    }
+}
