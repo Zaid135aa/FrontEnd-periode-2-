@@ -1,0 +1,93 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "header"
+        "nav"
+        "hero"
+        "categories"
+        "products"
+        "footer";
+    gap: 10px;
+    padding: 10px;
+}
+
+header {
+    grid-area: header;
+    background-color: lightblue;
+    padding: 30px;
+}
+
+nav {
+    grid-area: nav;
+    background-color: lightgreen;
+    padding: 20px;
+}
+
+.hero {
+    grid-area: hero;
+    background-color: orange;
+    padding: 60px;
+}
+
+aside {
+    grid-area: categories;
+    background-color: lightpink;
+    padding: 20px;
+}
+
+main {
+    grid-area: products;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 10px;
+    background-color: lightgray;
+    padding: 10px;
+}
+
+article {
+    background-color: white;
+    padding: 50px 20px;
+    text-align: center;
+    border: 1px solid black;
+}
+
+footer {
+    grid-area: footer;
+    background-color: lightblue;
+    padding: 30px;
+}
+
+
+
+@media (min-width: 600px) {
+    main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+
+@media (min-width: 1000px) {
+    body {
+        grid-template-columns: 250px 1fr;
+        grid-template-areas:
+            "header header"
+            "nav nav"
+            "hero hero"
+            "categories products"
+            "footer footer";
+    }
+
+    main {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
